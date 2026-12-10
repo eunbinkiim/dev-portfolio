@@ -132,3 +132,11 @@
 @media (max-width: 480px) {
   .tl-item { padding-left: 56px; }
 }
+
+.tl-node__text {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: 13px;
+  color: #4f46e5;
+  letter-spacing: .02em;
+}

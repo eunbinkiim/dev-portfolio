@@ -1,33 +1,64 @@
 {
     "experiences": [
         {
-            "title": "Software Engineer",
-            "subtitle": "XYZ Ltd",
-            "workType": "Full-time",
-            "workDescription": [
-                "Integrated **2** new product.",
-                "Worked on adding **def** to **bcd**. Improved speed by 50%."
-            ],
-            "dateText": "06/20XX – Present"
-        },
-        {
-            "title": "Software Engineer",
-            "subtitle": "XYZ Ltd",
+            "title": "Marketing Intern",
+            "subtitle": "Urban Creator Inc",
             "workType": "Internship",
             "workDescription": [
-                "Worked on abc."
+                "Identified **300+** U.S. creators, from micro to mega influencers, and coordinated **20+** partnerships across Instagram and TikTok for Soonhari.",
+                "Planned and produced Instagram Reels for **Lotteria USA**, from first concept to final edit.",
+                "Helped plan the first **Los Angeles Korean Film Festival** with the Korean Cultural Center Los Angeles.",
+                "Researched Korean cultural activities for **United Airlines** and the Korea Tourism Organization to celebrate United's first Newark to Incheon flight, and proposed a passenger welcome kit."
             ],
-            "dateText": "01/20XX – 05/20XX"
+            "dateText": "Summer 2026"
         },
         {
-            "title": "App Developer",
-            "subtitle": "ABC Pvt Ltd",
-            "workType": "Freelance",
+            "title": "Korean Language Tutor",
+            "subtitle": "UC Berkeley",
+            "workType": "Part-time",
             "workDescription": [
-                "Developed the official apps for the startup for both Android and iOS using hybrid framework.",
-                "Done bcd work."
+                "Tutor students in Korean, working with a Korean course professor."
             ],
-            "dateText": "09/20XX – 01/20YY"
+            "dateText": "Fall 2026"
+        },
+        {
+            "title": "Project Manager",
+            "subtitle": "Idea Factory",
+            "workType": "Student Consulting",
+            "workDescription": [
+                "Lead analyst teams on client engagements at Berkeley's student run marketing and strategy consulting agency.",
+                "**LABO-H by Amorepacific** · Recruited and managed **8** student analysts. Led Gen Z research, TikTok strategy, and campus activations.",
+                "**LAKA** · Ran market research and surveys, analyzed **600+** survey responses, and delivered a final strategy presentation."
+            ],
+            "dateText": "2025 – Present"
+        },
+        {
+            "title": "Finance Intern",
+            "subtitle": "Private Company Insights",
+            "workType": "Remote",
+            "workDescription": [
+                "Organized financial data and calculated ratios for credit scoring analysis."
+            ],
+            "dateText": "Jun 2025 – Aug 2025"
+        },
+        {
+            "title": "Marketing Member",
+            "subtitle": "Her Campus Media, UC Berkeley",
+            "workType": "Campus Organization",
+            "workDescription": [
+                "Helped grow the Her Campus brand on campus and online.",
+                "Ran campus campaigns for **Nair**, including a social event at UC Berkeley with product giveaways and an interactive brand experience."
+            ],
+            "dateText": "2025"
+        },
+        {
+            "title": "Undergraduate Research Assistant",
+            "subtitle": "UC Berkeley Department of Sociology",
+            "workType": "Research",
+            "workDescription": [
+                "Reviewed interview transcripts and analyzed social media posts."
+            ],
+            "dateText": "Previous"
         }
     ]
 }

@@ -41,7 +41,11 @@ function Skills(props) {
                   <div className="skill-grid">
                     {category.items.map((item) => (
                       <div key={item.title} className="skill-item">
-                        <img src={item.icon} alt={item.title} />
+                        {item.icon ? (
+                          <img src={item.icon} alt={item.title} />
+                        ) : (
+                          <span className="skill-emoji" aria-hidden="true">{item.emoji}</span>
+                        )}
                         <span>{item.title}</span>
                       </div>
                     ))}

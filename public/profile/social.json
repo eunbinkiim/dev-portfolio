@@ -1,20 +1,7 @@
 {
     "social": [
-        {
-            "network" : "linkedin",
-            "href": "https://linkedin.com/"
-        },
-        {
-            "network" : "github",
-            "href": "https://github.com/mayankagarwal09"
-        },
-        {
-            "network" : "leetcode",
-            "href": "https://leetcode.com/"
-        },
-        {
-            "network" : "email",
-            "href": "mailto:test@test.com"
-        }
+        { "network": "linkedin", "href": "https://www.linkedin.com/in/julie-kim-e/" },
+        { "network": "github", "href": "https://github.com/eunbinkiim" },
+        { "network": "email", "href": "mailto:eunbink@berkeley.edu" }
     ]
 }
