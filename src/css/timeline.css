@@ -140,3 +140,25 @@
   color: #4f46e5;
   letter-spacing: .02em;
 }
+
+/* School logos fill the whole icon box */
+.tl--education .tl-item {
+  padding-left: 84px;
+}
+.tl--education .tl-node--icon {
+  width: 64px;
+  height: 64px;
+  left: -12px;
+  border-radius: 14px;
+  padding: 0;
+  overflow: hidden;
+}
+@media (max-width: 576px) {
+  .tl--education .tl-item { padding-left: 72px; }
+  .tl--education .tl-node--icon { width: 52px; height: 52px; left: -6px; }
+}
+.tl--education .tl-node--icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

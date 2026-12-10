@@ -5,14 +5,21 @@
             "cardTitle": "Master in Management (MiM)",
             "cardSubtitle": "University of Chicago Booth School of Business",
             "cardDetailedText": "Incoming student",
-            "short": "Booth"
+            "short": "Booth",
+            "icon": {
+                "src": "images/education/booth.png",
+                "alt": "Chicago Booth logo"
+            }
         },
         {
             "title": "Expected May 2027",
             "cardTitle": "B.A., Sociology",
             "cardSubtitle": "University of California, Berkeley",
-            "cardDetailedText": "Transferred from Kapiʻolani Community College",
-            "short": "UCB"
+            "short": "UCB",
+            "icon": {
+                "src": "images/education/berkeley.png",
+                "alt": "UC Berkeley logo"
+            }
         }
     ]
 }
