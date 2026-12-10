@@ -1,0 +1,1 @@
+import{a as e,i as t,l as n,o as r}from"./index-DbEeiWnB.js";r();var i=n(t(),1),a=n(e(),1);function o(e){let{title:t}=e;return(0,a.jsx)(`div`,{className:`header`,children:t})}o.propTypes={title:i.default.string.isRequired};export{o as default};
