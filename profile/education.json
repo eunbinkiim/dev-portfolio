@@ -1,0 +1,24 @@
+{
+    "education": [
+        {
+            "title": "Starting after May 2027",
+            "cardTitle": "Master in Management (MiM)",
+            "cardSubtitle": "University of Chicago Booth School of Business",
+            "cardDetailedText": "Incoming student",
+            "short": "Booth"
+        },
+        {
+            "title": "Expected May 2027",
+            "cardTitle": "B.A., Sociology",
+            "cardSubtitle": "University of California, Berkeley",
+            "cardDetailedText": "Transferred from Kapiʻolani Community College",
+            "short": "UCB"
+        },
+        {
+            "title": "Before transferring to Berkeley",
+            "cardTitle": "Transfer Coursework",
+            "cardSubtitle": "Kapiʻolani Community College, Honolulu, Hawaiʻi",
+            "short": "KCC"
+        }
+    ]
+}

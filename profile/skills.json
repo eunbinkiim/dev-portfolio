@@ -1,0 +1,31 @@
+{
+    "intro": "The skills I've built through internships, student consulting, and research:",
+    "skills": [
+        {
+            "title": "Marketing",
+            "items": [
+                { "emoji": "🤝", "title": "Influencer Marketing" },
+                { "emoji": "🎬", "title": "Social Content" },
+                { "emoji": "🎪", "title": "Campus Activations" },
+                { "emoji": "📅", "title": "Event Planning" }
+            ]
+        },
+        {
+            "title": "Research & Strategy",
+            "items": [
+                { "emoji": "🔎", "title": "Market Research" },
+                { "emoji": "📊", "title": "Competitor Analysis" },
+                { "emoji": "📝", "title": "Survey Analysis" },
+                { "emoji": "🧮", "title": "Financial Ratios" }
+            ]
+        },
+        {
+            "title": "Leadership & Languages",
+            "items": [
+                { "emoji": "👥", "title": "Team Leadership" },
+                { "emoji": "🇰🇷", "title": "Korean" },
+                { "emoji": "🇺🇸", "title": "English" }
+            ]
+        }
+    ]
+}

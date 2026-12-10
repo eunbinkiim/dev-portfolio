@@ -1,0 +1,59 @@
+{
+    "projects": [
+        {
+            "image": "https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/df1d78dd-9f76-4bbd-b182-3f086deda024_rwc_337x22x623x351x623.png?h=85d39affab6ecb4b744a975f698f5c8b",
+            "title": "Soonhari Influencer Campaign",
+            "bodyText": "- Identified **300+** U.S. creators, from micro to mega influencers.\n- Coordinated **20+** partnerships across Instagram and TikTok.",
+            "links": [{ "text": "See the content", "href": "https://juliek0703.myportfolio.com/urban-creator-inc-2" }],
+            "tags": ["Urban Creator", "Influencer Marketing", "Instagram", "TikTok"]
+        },
+        {
+            "title": "Lotteria USA Social Marketing",
+            "bodyText": "- Planned and produced Instagram Reels from first concept to final edit.\n- Some Reels featured Soonhari creator collaborations.",
+            "links": [{ "text": "Watch the Reels", "href": "https://juliek0703.myportfolio.com/urban-creator-inc-2" }],
+            "tags": ["Urban Creator", "Instagram Reels", "Content"]
+        },
+        {
+            "image": "https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/b43b9994-15ba-4329-9cbe-e09d3ca29244_rwc_0x261x1200x676x1200.jpg?h=445207288e4f8c6677ed7aa297f74017",
+            "title": "FLIMEAL U.S. Launch",
+            "bodyText": "- Helped a Korean protein shake brand build awareness as it entered the U.S.\n- Ran campus tastings at UC Berkeley and gathered student feedback.\n- Produced Instagram Reels with student reactions, recipes, and day in the life videos.",
+            "links": [
+                { "text": "Instagram", "href": "https://www.instagram.com/flimeal_global/" },
+                { "text": "TikTok", "href": "https://www.tiktok.com/@flimeal_us" }
+            ],
+            "tags": ["Market Entry", "Sampling", "Instagram Reels"]
+        },
+        {
+            "image": "https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/b9ab9310-0b25-4eef-a7a7-2b9e4b8efcba_car_16x9.jpg?h=fb3b8b64797a9c2fb0a4da7b11eacd44",
+            "title": "LABO-H by Amorepacific",
+            "bodyText": "- Recruited and managed a team of **8** student analysts.\n- Led Gen Z competitive research, TikTok strategy, and on campus activations.",
+            "links": [{ "text": "Full project", "href": "https://juliek0703.myportfolio.com/idea-factory" }],
+            "tags": ["Idea Factory", "Beauty", "Gen Z", "TikTok"]
+        },
+        {
+            "title": "LAKA",
+            "bodyText": "- Market research, competitor analysis, and surveys for a Korean gender neutral beauty brand.\n- Analyzed **600+** survey responses and designed pop up activations.",
+            "links": [{ "text": "Full project", "href": "https://juliek0703.myportfolio.com/idea-factory" }],
+            "tags": ["Idea Factory", "Beauty", "Survey Research"]
+        },
+        {
+            "image": "https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/2e92ed23-87d8-4a53-9129-de5139198289_car_16x9.png?h=a006f88169e6cec450d5abe8e39da6a7",
+            "title": "Nair x Her Campus",
+            "bodyText": "- Ran campus campaigns to build Nair awareness among Gen Z.\n- Hosted a social event at UC Berkeley with product giveaways.",
+            "links": [{ "text": "TikTok", "href": "https://vt.tiktok.com/ZSHq9Peqw/" }],
+            "tags": ["Her Campus", "Event Marketing", "Gen Z"]
+        },
+        {
+            "title": "Los Angeles Korean Film Festival",
+            "bodyText": "- Helped plan the first festival with the Korean Cultural Center Los Angeles.\n- Researched other festivals' programs and coordinated the event schedule.",
+            "links": [{ "text": "Learn more", "href": "https://juliek0703.myportfolio.com/urban-creator-inc-2" }],
+            "tags": ["Urban Creator", "Event Planning"]
+        },
+        {
+            "title": "United Airlines x Korea Tourism Organization",
+            "bodyText": "- Researched Korean cultural activities for United's first Newark to Incheon flight.\n- Reached out to event partners and proposed a passenger welcome kit.",
+            "links": [{ "text": "Learn more", "href": "https://juliek0703.myportfolio.com/urban-creator-inc-2" }],
+            "tags": ["Urban Creator", "Partnerships", "Travel"]
+        }
+    ]
+}
